@@ -43,10 +43,10 @@ backend/htmlcov/
 .ipynb_checkpoints/
 
 # Generated model/data artifacts
-*.keras
-*.h5
-*.pkl
-*.joblib
-*.onnx
-*.pt
-*.pth
+# *.keras
+# *.h5
+# *.pkl
+# *.joblib
+# *.onnx
+# *.pt
+# *.pth
